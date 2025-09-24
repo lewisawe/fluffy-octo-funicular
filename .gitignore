@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# But keep these files
+!docker-compose.yml
+!Dockerfile
+!etl_pipeline.py
+!requirements.txt
+!README.md
+!.gitignore
